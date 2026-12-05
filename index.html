@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fieldnotes — Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <span class="brand">◈ FIELDNOTES</span>
+    <span>Photography collection</span>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <h1 id="page-title">Image <em>gallery</em></h1>
+      <p>Explore landscapes, city scenes, and wildlife in nine photographs.</p>
+    </section>
+    <section aria-label="Photo collection">
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter by category">
+          <button type="button" data-category="All" aria-pressed="true">All photos</button>
+          <button type="button" data-category="Nature" aria-pressed="false">Nature</button>
+          <button type="button" data-category="City" aria-pressed="false">City</button>
+          <button type="button" data-category="Wildlife" aria-pressed="false">Wildlife</button>
+        </div>
+        <p id="photo-count" role="status"></p>
+      </div>
+      <div class="gallery" id="gallery"></div>
+    </section>
+  </main>
+  <dialog id="lightbox" aria-labelledby="photo-title">
+    <div class="viewer">
+      <div class="viewer-header">
+        <p id="photo-position" aria-live="polite"></p>
+        <button type="button" id="close" aria-label="Close lightbox" autofocus>×</button>
+      </div>
+      <figure>
+        <img id="full-photo" alt="">
+        <figcaption id="photo-title"></figcaption>
+      </figure>
+      <div class="viewer-nav">
+        <button type="button" id="previous">← Previous</button>
+        <button type="button" id="next">Next →</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
