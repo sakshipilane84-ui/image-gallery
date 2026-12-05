@@ -1,4 +1,4 @@
-# Task 1 — Image Gallery
+Image Gallery
 
 Extract the ZIP and open `index.html` in a modern browser. The photos are included, so the gallery works offline. To edit the project, open the extracted folder in VS Code.
 
